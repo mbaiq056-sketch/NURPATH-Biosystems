@@ -1,69 +1,30 @@
-# NURPATH BioSystems — Homepage v1.1
+# NURPATH BioSystems — Website v2.0 (Multi-page)
 
-A responsive, bilingual (English / Bahasa Indonesia) corporate homepage built with plain HTML, CSS, and JavaScript for GitHub Pages. Includes a dedicated Scientific & Technical Services section with six initial service lines.
+This repository contains the NURPATH BioSystems corporate website for GitHub Pages.
 
-## Project structure
+## Pages
+- `index.html` — Home
+- `about.html` — About Us
+- `business-areas.html` — Business Areas
+- `services.html` — Scientific & Technical Services
+- `research.html` — Research & Innovation
+- `publications.html` — Publications and five category sections
+- `partnerships.html` — Partnerships
+- `contact.html` — Contact
 
-```text
-nurpath-biosystems-homepage/
-├── index.html
-├── README.md
-└── assets/
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   └── main.js
-    └── images/
-        ├── favicon.png
-        ├── nurpath-logo.png
-        └── nurpath-logo.webp
-```
+## Shared assets
+- `assets/css/style.css` — Single global design system and responsive styles
+- `assets/js/main.js` — Shared navigation, bilingual translations, and interactions
+- `assets/images/` — Logo and favicon assets
 
-## Run locally
+## GitHub Pages setup
+1. Upload the contents of this folder to the repository root (do not upload the outer folder itself).
+2. In **Settings → Pages**, select **Deploy from a branch**.
+3. Choose branch `main` and folder `/ (root)`, then Save.
+4. Visit the GitHub Pages URL shown in the Pages settings.
 
-Open `index.html` in a modern web browser. The site does not require a build step, package manager, or command line.
+## Navigation and language
+All main navigation links lead to their own HTML page. The Publications dropdown links to the matching category section on `publications.html`. English and Bahasa Indonesia are available on every page; the visitor's language selection is saved in browser storage and reused across pages.
 
-## Publish through GitHub web interface
-
-1. Open the GitHub repository where the new NURPATH BioSystems website will live.
-2. Choose **Add file → Upload files**.
-3. Extract this ZIP on your computer first.
-4. Open the extracted `nurpath-biosystems-homepage` folder.
-5. Upload the **contents** of that folder (not the outer folder itself). `index.html` must sit in the repository's publishing root. Keep the `assets` folder and its subfolders intact.
-6. Add a commit message such as `Build NURPATH BioSystems homepage` and select **Commit changes**.
-7. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select the intended branch (commonly `main`) and the `/ (root)` folder, then save.
-8. After GitHub Pages publishes the site, open the Pages URL shown in Settings → Pages.
-
-If GitHub Pages is already enabled for this repository, uploading and committing the files in its configured publishing root is sufficient.
-
-## Language behaviour
-
-- English is the initial language.
-- The EN / ID buttons switch all translated homepage text, including the full Services section.
-- The visitor's selected language is remembered in the browser when local storage is available.
-- To change or add translations, edit the `translations` object in `assets/js/main.js`.
-
-## Navigation behaviour in this first release
-
-The header and footer links currently navigate to sections on the homepage so the navigation works while the site is being built. The Publications dropdown links to the five publication-category blocks in the homepage. When the separate pages are developed, their links can be changed to the corresponding HTML files.
-
-## Important notes
-
-- This release intentionally contains the homepage only. It does not create the other six HTML pages yet.
-- The text describes NURPATH BioSystems as a company in development. The six service lines are presented as an initial service portfolio in development, not as a claim that all services are already operational. Scope, deliverables, timelines, and availability are to be assessed individually as service operations are established.
-- The contact section does not invent an email address or provide a non-functional form. Add the official contact details once they are available.
-- The logo is included in both original PNG and optimized WebP formats. The homepage uses the WebP version to reduce page weight.
-- Google Fonts are loaded online when available. System-font fallbacks are defined in the CSS.
-
-## Initial service portfolio
-
-The homepage presents six service lines:
-
-1. Bioinformatics & Genomics Analysis (priority service)
-2. Biostatistics & Statistical Analysis
-3. AI & Machine Learning for Life Sciences
-4. Scientific Research Support
-5. Scientific Visualization & Publication Support
-6. Biotechnology & Bioinformatics Training
-
-The service list is bilingual. Edit the matching `service_*` and `services_*` entries in `assets/js/main.js` to update the English and Indonesian copy. The cards and layout are styled in the single `assets/css/style.css` file.
+## Notes
+NURPATH BioSystems is presented as a company in development. Contact details, partners, active projects, and publication records are not invented. Add verified information when it is ready for public release.
