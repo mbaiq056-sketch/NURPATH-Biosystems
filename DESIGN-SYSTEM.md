@@ -1,10 +1,9 @@
-# NURPATH BioSystems — Design System
+# NURPATH BioSystems — Design System (v2.1)
 
 ## Brand
 **NURPATH BioSystems**  
 **Tagline:** Innovating Biotechnology for Better Lives.  
 **Positioning:** Broad biotechnology company.  
-**Status:** Developing.
 
 ## Visual direction
 Premium scientific corporate: light corporate hero sections, deep navy content bands, teal and turquoise highlights, generous whitespace, and restrained scientific orbital motifs. The existing NURPATH logo is the primary brand mark.

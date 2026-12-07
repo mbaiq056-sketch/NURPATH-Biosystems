@@ -1,4 +1,4 @@
-# NURPATH BioSystems — Website v2.0 (Multi-page)
+# NURPATH BioSystems — Website v2.1 (Multi-page)
 
 This repository contains the NURPATH BioSystems corporate website for GitHub Pages.
 
@@ -27,4 +27,9 @@ This repository contains the NURPATH BioSystems corporate website for GitHub Pag
 All main navigation links lead to their own HTML page. The Publications dropdown links to the matching category section on `publications.html`. English and Bahasa Indonesia are available on every page; the visitor's language selection is saved in browser storage and reused across pages.
 
 ## Notes
-NURPATH BioSystems is presented as a company in development. Contact details, partners, active projects, and publication records are not invented. Add verified information when it is ready for public release.
+The website presents NURPATH BioSystems as a broad biotechnology company. Only verified contact details, partners, active projects, and publication records should be published.
+
+## Brand copy update (v2.1)
+- Removed public-facing company-development status labels and related wording.
+- Updated English and Bahasa Indonesia brand descriptions and contact messaging.
+- Kept the existing page structure, navigation, shared assets, and bilingual language switcher.
