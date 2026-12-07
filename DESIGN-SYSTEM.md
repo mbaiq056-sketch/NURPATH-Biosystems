@@ -1,35 +1,38 @@
-# NURPATH BioSystems — Design System (v2.1)
+# NURPATH BioSystems Design System v3.0
 
-## Brand
-**NURPATH BioSystems**  
-**Tagline:** Innovating Biotechnology for Better Lives.  
-**Positioning:** Broad biotechnology company.  
+## Design direction
+Editorial life-sciences corporate design: spacious typography, people-and-science photography, purposeful storytelling, clear page hierarchy and restrained use of colour.
 
-## Visual direction
-Premium scientific corporate: light corporate hero sections, deep navy content bands, teal and turquoise highlights, generous whitespace, and restrained scientific orbital motifs. The existing NURPATH logo is the primary brand mark.
-
-## Color tokens
-- Deep Navy: `#061E2B`
-- Midnight Blue: `#082838`
-- Teal: `#087D7E`
-- Turquoise: `#43D8C1`
-- Mint: `#DFF6F1`
-- Paper: `#F6FAF9`
-- White: `#FFFFFF`
+## Brand palette
+- Deep Navy: `#082D3B`
+- Secondary Navy: `#0D3C4B`
+- Teal: `#087F80`
+- Mint: `#54D4C0`
+- Pale Background: `#F2F8F6`
+- Warm White: `#FBFCFA`
+- Body Text: `#607985`
 
 ## Typography
 - Headings: Manrope
 - Body: DM Sans
 
-## Technical architecture
-- Eight independent HTML pages in the repository root.
-- One shared stylesheet: `assets/css/style.css`.
-- One shared JavaScript file: `assets/js/main.js`.
-- Shared header, footer, navigation, language switcher, and responsive behavior.
-- English and Bahasa Indonesia translations on all pages.
-- Relative URLs are used for compatibility with GitHub Pages project sites.
+## Shared components
+- Sticky global header and responsive navigation
+- EN / ID language toggle
+- Editorial page hero with photography
+- Section kicker, heading and lead copy
+- Editorial split layouts
+- Area, service, topic and partner cards
+- Process steps
+- Call-to-action panel
+- Shared footer
 
-## Page map
-Home · About Us · Business Areas · Services · Research & Innovation · Publications · Partnerships · Contact.
+## Responsive breakpoints
+- Desktop: above 920px
+- Tablet: 651px–920px
+- Mobile: up to 650px
 
-The Publications dropdown points to five category sections on the dedicated Publications page: Journals, Articles, Conference Proceedings, Preprints, and Research Reports.
+## Content principles
+- Home introduces each topic; individual pages explain it in depth.
+- Distinguish current services from exploratory research interests.
+- Do not imply existing laboratories, validated products, staff, partners or contact channels unless confirmed.

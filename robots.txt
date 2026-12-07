@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nurpathbiosystems.com/sitemap.xml
