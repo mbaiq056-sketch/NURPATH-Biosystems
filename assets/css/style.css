@@ -164,3 +164,8 @@
 .oncopatch-product-visual{background:transparent!important;min-height:300px!important;overflow:visible!important;padding:clamp(12px,2vw,28px)}
 .oncopatch-product-visual img{width:100%;height:auto;min-height:0!important;max-height:360px;object-fit:contain!important}
 .oncopatch-product-visual .visual-caption{display:none}
+
+/* OncoPatch hero logo: transparent, cropped asset with no decorative panel */
+.oncopatch-product-visual{background:transparent!important;border:0!important;box-shadow:none!important;min-height:0!important;padding:clamp(16px,3vw,42px)!important;display:flex;align-items:center;justify-content:center;overflow:visible!important}
+.oncopatch-product-visual img{display:block;width:min(100%,680px)!important;height:auto!important;max-height:none!important;min-height:0!important;object-fit:contain!important;background:transparent!important}
+.oncopatch-product-visual .visual-caption{display:none!important}
