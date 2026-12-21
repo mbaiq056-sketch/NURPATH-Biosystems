@@ -87,3 +87,21 @@
   .cinematic-overlay { padding: 1.25rem; }
   .cinematic-overlay h2 { max-width: 95%; font-size: clamp(1.5rem, 7vw, 2.2rem); }
 }
+
+
+/* OncoPatch project feature */
+.oncopatch-home-card{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center;padding:34px;border:1px solid var(--line,#dce7e5);background:#f5f9f8;text-decoration:none;color:inherit;transition:transform .25s ease,border-color .25s ease}
+.oncopatch-home-card:hover{transform:translateY(-4px);border-color:#159b91}
+.oncopatch-home-logo{background:#fff;padding:18px;display:flex;align-items:center;justify-content:center;min-height:250px}
+.oncopatch-home-logo img{display:block;width:100%;max-width:520px;height:auto}
+.oncopatch-home-copy h3{font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.15;margin:14px 0}
+.oncopatch-home-copy p,.area-project-callout p{color:var(--muted,#5e7075);line-height:1.75}
+.area-project-callout{grid-column:1/-1;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:30px;background:#f2f8f7;border-left:4px solid #0b9e91;margin:8px 0 26px}
+.area-project-callout h3{font-size:1.5rem;line-height:1.2;margin:12px 0}
+.area-project-callout img{width:100%;height:auto;background:#fff;display:block}
+.oncopatch-hero-logo{background:#fff;padding:24px;display:flex;align-items:center;justify-content:center;min-height:280px}
+.oncopatch-hero-logo img{width:100%;height:auto;display:block}
+.oncopatch-editorial-logo{background:#fff;padding:24px;display:flex;align-items:center;justify-content:center}
+.oncopatch-editorial-logo img{width:100%;height:auto;display:block}
+.oncopatch-directions{margin-top:28px}
+@media(max-width:760px){.oncopatch-home-card,.area-project-callout{grid-template-columns:1fr;gap:22px;padding:22px}.oncopatch-home-logo{min-height:160px}.oncopatch-hero-logo{min-height:180px;padding:16px}}
