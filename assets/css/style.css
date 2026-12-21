@@ -152,3 +152,15 @@
  .oncopatch-accordion{padding:0 17px}
  .contact-email{font-size:15px;overflow-wrap:anywhere}
 }
+
+/* OncoPatch visual refinements */
+.oncopatch-home-logo{background:transparent!important;border:0!important;box-shadow:none!important}
+.oncopatch-home-logo img{width:min(100%,420px);height:auto;object-fit:contain;background:transparent}
+.area-project-callout>img{background:transparent!important;mix-blend-mode:multiply;object-fit:contain}
+.oncopatch-technical-figure{margin:0;background:#f4f8f7;border:1px solid #e2ece9;padding:clamp(12px,2vw,26px);border-radius:4px}
+.oncopatch-technical-figure img{display:block;width:100%;height:auto;object-fit:contain}
+.oncopatch-technical-figure figcaption{margin-top:12px;color:#63777b;font-size:13px;line-height:1.55}
+
+.oncopatch-product-visual{background:transparent!important;min-height:300px!important;overflow:visible!important;padding:clamp(12px,2vw,28px)}
+.oncopatch-product-visual img{width:100%;height:auto;min-height:0!important;max-height:360px;object-fit:contain!important}
+.oncopatch-product-visual .visual-caption{display:none}
